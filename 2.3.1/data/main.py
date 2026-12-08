@@ -76,7 +76,7 @@ def read(file_name):
         A = [float(line.replace(',', '.')) for line in file]
         return A
 
-Y = read('0.txt')
+Y = read('/home/user/repo/lab/2.3.1/data/0.txt')
 X = [i for i in range(len(Y))]
 
 
